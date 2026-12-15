@@ -16,12 +16,12 @@ rm -rf out && mkdir -p out/classes out/gen
 "$BT/aapt2" compile --dir res -o out/res.zip
 "$BT/aapt2" link -o out/base.apk --manifest AndroidManifest.xml -I "$AJ" \
   --java out/gen \
-  --min-sdk-version 34 --target-sdk-version 36 --version-code 1 --version-name 1.0 out/res.zip
+  --min-sdk-version 34 --target-sdk-version 36 --version-code 2 --version-name 1.1 out/res.zip
 
 javac --release 17 -nowarn -Xlint:-options -cp "$AJ:$GM_JAR" -d out/classes \
   $(find out/gen src -name '*.java')
 
-# Host JVM self-check (489-LED mask, all 12 effects, button events, cat statuses, AOD)
+# Host JVM self-check (489-LED mask, all 10 effects, button events, cat statuses, AOD)
 java -cp "out/classes:$AJ:$GM_JAR" dev.mur4ev.glyphmatrix.SelfCheck
 
 "$BT/d8" --release --min-api 34 --lib "$AJ" --output out \

@@ -21,14 +21,16 @@ No Gradle required — builds cleanly in ~2 seconds directly with Android SDK `a
 - **Плазменный магнит (Plasma Magnet)** — drifting sparks pulled into a swirling center vortex on hold, exploding outward on release.
 - **Костёр и салют (Bonfire & Fireworks)** — flickering campfire; holding fans flames and launches pixel fireworks.
 
-### 3. `GlyphLab Кот` (Status Kitten Mascot)
-- Calm compact kitten sitting in the lower half of the circular matrix (`x = 8..16`, dead-center `x = 12`) with episodic non-looping idle scenes (paw grooming, yawning, curious look + ear twitch, floating dust mote, micro-nap with `Z`).
-- Consistent top status zone:
-  - **Charging wattage:** steady non-blinking real Watts (`5W`, `18W` + side streaks, `55W` + dual spinning rim arcs), full battery icon at `100%`, blinking empty battery `< 20%`.
-  - **Telegram / inugram / AyuGram / NekoGram:** paper plane swoops overhead → kitten crouches & wiggles → stretched two-paw airborne pounce slaps the plane away → soft landing watching it depart; leaves a detailed blinking 5×5 paper plane icon while unread.
-  - **TikTok:** single note materializes beside the kitten → kitten turns and smacks it with one paw → watches it drop, bounce on the floor, and vanish; leaves a detailed blinking 5×6 TikTok note icon while unread.
-  - **Music playback:** top mini-equalizer + ear/tail groove.
-- **Glyph Button:** hold to pet (happy squint + floating hearts), long press for a 3-second circular battery `%` / `W` / unread readout.
+### 3. `GlyphLab Кот` (2.5D kitten)
+The kitten turns toward a sound, washes its face, stretches and yawns, follows a dust mote or settles down for a nap. Each session varies the sequence and pauses between actions.
+
+- **Telegram / inugram / AyuGram / NekoGram** — the kitten tracks a paper plane, crouches, leaps to bat it away with one paw and cushions the landing.
+- **TikTok** — the kitten shifts its weight onto one paw, swats a note with the other and watches it bounce.
+- **Other notifications** — the kitten perks up and looks toward a bell. If more notifications arrive during a reaction, the latest one plays next.
+- **Phone status** — charging power, battery and unread indicators appear above the ears. During music playback, the kitten sways below a small equalizer. Always-on mode uses a still pose.
+- **Glyph Button** — pet the kitten to see it lean into a stroke and knead its paws. A long press shows the battery, charging power or unread status for about three seconds.
+
+On Windows with JDK 17+, run `preview.bat` for the interactive simulator or `preview.bat --check` to test all ten effects, paw contact, notification timing and the always-on frame.
 
 ## Installation
 
