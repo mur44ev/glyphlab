@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GlyphLab</string>
+    <string name="toy_idle_name">GlyphLab Idle</string>
+    <string name="toy_idle_summary">Сонар, лава-лампа, варп, матричный дождь и 3D-пончик</string>
+    <string name="toy_interactive_name">GlyphLab Пульс</string>
+    <string name="toy_interactive_summary">Рябь, реактор, магнит и салют с откликом на кнопку</string>
+    <string name="toy_cat_name">GlyphLab Кот</string>
+    <string name="toy_cat_summary">Котёнок-маскот: зарядка (1/2/3 молнии), Telegram, TikTok и idle-сценки</string>
+    <string name="notif_listener_label">GlyphLab Уведомления</string>
+</resources>

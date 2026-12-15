@@ -1,0 +1,5 @@
+out/
+*.apk
+*.apk.idsig
+libs/glyph-matrix-sdk-classes.jar
+.DS_Store
